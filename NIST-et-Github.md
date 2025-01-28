@@ -1,7 +1,11 @@
 
 | Modèles de service| Observations | Évaluation |
 | ----------- | ----------- | ----------- |
-| texte | texte | texte |
-| texte | texte | texte |
+| Traditional On-Premises | hardware : non  bla| texte |
+| IaaS | texte | texte |
+| CaaS | texte | texte |
+| PaaS | texte | texte |
+| FaaS | texte | texte |
+| SaaS | texte | texte |
 
 
