@@ -1,11 +1,10 @@
 
 | Modèles de service| Observations | Évaluation |
 | ----------- | ----------- | ----------- |
-| Traditional On-Premises | hardware : non   bla| texte |
-| IaaS | texte | texte |
-| CaaS | texte | texte |
-| PaaS | texte | texte |
-| FaaS | texte | texte |
+| IaaS | on peut pas choisir l'os | Pas IaaS |
+| CaaS | on peut pas choisir le runtime | Pas CaaS|
+| PaaS | On n'a pas accès au scaling | Pas PaaS |
+| FaaS | on n'a pas accès au code de l'appli | texte |
 | SaaS | texte | texte |
 
 
