@@ -1,4 +1,4 @@
 | machine | configuration |
 | ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
+| Lin | Title |
+| WIn | Text |
